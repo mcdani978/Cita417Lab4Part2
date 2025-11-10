@@ -1,0 +1,23 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/QuestSystem/BluePrints/BP_Quest_Manager.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/QuestSystem/BluePrints/BPI_QuestManagement.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/QuestSystem/BluePrints/BPI_SingleQuest.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/QuestSystem/BluePrints/WDG_Instruction.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/QuestSystem/BluePrints/BP_Quest_FollowPath.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/MU/BTTQ6BR6680SWQZ847JU1O.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/YU/Q48ZDIIB3BSD363SKOOWDV.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/QuestSystem/BluePrints/BP_Quest_Lit_Fire.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/UA/WC60TFWXVC408WS4QTAR7X.uasset",
+				"C:/Users/Student/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/DK/LWOLUHEA210MIYH59A0DGJ.uasset"
+			]
+		}
+	]
+}
